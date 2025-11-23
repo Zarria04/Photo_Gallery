@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Galerie Photo Accessible - Projet Final</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main>
+    <h1>Galerie photo accessible</h1>
+
+    <!-- Zone d'affichage principal -->
+    <section id="viewer" aria-labelledby="viewerTitle">
+      <h2 id="viewerTitle" class="visually-hidden">Visionneuse d'image</h2>
+
+      <!-- grand cadre qui affichera le background-image et la légende -->
+      <figure id="largeFigure" tabindex="-1" aria-live="polite">
+        <div id="largeImage" role="img" aria-label="Image principale" ></div>
+        <figcaption id="largeCaption">Image originale — aucune photo sélectionnée.</figcaption>
+      </figure>
+    </section>
+
+    <!-- miniatures -->
+    <section id="thumbs" aria-labelledby="thumbsTitle">
+      <h2 id="thumbsTitle">Miniatures</h2>
+      <div id="thumbList" class="thumb-list">
+        <!-- Les images ci-dessous ont un alt unique. On n'ajoutera pas tabindex ici en HTML:
+             le script JavaScript s'en chargera au chargement (exigence du projet). -->
+        <figure class="thumb">
+          <img src="https://picsum.photos/id/1015/200/140" alt="Côte rocheuse au coucher du soleil" data-large="https://picsum.photos/id/1015/800/500">
+          <figcaption>Rochers au coucher</figcaption>
+        </figure>
+
+        <figure class="thumb">
+          <img src="https://picsum.photos/id/1025/200/140" alt="Gros plan d'un chien qui regarde l'objectif" data-large="https://picsum.photos/id/1025/800/500">
+          <figcaption>Portrait d'un chien</figcaption>
+        </figure>
+
+        <figure class="thumb">
+          <img src="https://picsum.photos/id/103/200/140" alt="Montagnes enneigées sous ciel bleu" data-large="https://picsum.photos/id/103/800/500">
+          <figcaption>Montagnes enneigées</figcaption>
+        </figure>
+
+        <figure class="thumb">
+          <img src="https://picsum.photos/id/1041/200/140" alt="Champ de fleurs colorées à perte de vue" data-large="https://picsum.photos/id/1041/800/500">
+          <figcaption>Champ de fleurs</figcaption>
+        </figure>
+
+        <figure class="thumb">
+          <img src="https://picsum.photos/id/1069/200/140" alt="Vue urbaine avec bâtiments modernes" data-large="https://picsum.photos/id/1069/800/500">
+          <figcaption>Ville moderne</figcaption>
+        </figure>
+
+        <figure class="thumb">
+          <img src="https://picsum.photos/id/1074/200/140" alt="Route sinueuse traversant une forêt" data-large="https://picsum.photos/id/1074/800/500">
+          <figcaption>Route en forêt</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
